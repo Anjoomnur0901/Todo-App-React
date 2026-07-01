@@ -1,0 +1,18 @@
+##Checking node version
+node --version
+
+##Create React Project with Create
+npx create-react-app my-appName
+
+
+##Running
+cd my-appName
+npm start
+
+## Basics
+1. Only Load App component to the index.js file and others should be loaded in App.js file
+2. style.css carries the global styling, other styling files should be created on the src folder and needs to be imported to use.
+3. props used to send value inside any components
+4. destructuring breaks multiple values that is inside props so we can use them individually.
+5. Adding and mapping data to components from json file. Example: {Data.map((item,index)=> <Card key={index} title={item.title} description={item.description} />)}
+
